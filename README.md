@@ -1,5 +1,7 @@
 # AI Workflow Audit Toolkit
 
+[![tests](https://github.com/zackhmartin-dot/ai-workflow-audit-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/zackhmartin-dot/ai-workflow-audit-toolkit/actions/workflows/tests.yml)
+
 A practical kit for finding which repetitive work in a business is worth automating with AI, and which isn't.
 
 Most AI projects start with a tool. This one starts with the work: what repeats, how long it takes, how risky mistakes are, and whether the data is ready.
